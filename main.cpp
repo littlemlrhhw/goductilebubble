@@ -37,20 +37,40 @@ void swap_values() {
     (void)b;
 }
 
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}
+
+void vector_max() {
+    std::vector<int> values;
+    values.push_back(11);
+    values.push_back(29);
+    values.push_back(7);
+    int best = values[0];
+    for (std::size_t i = 1; i < values.size(); ++i) {
+        if (values[i] > best) best = values[i];
+    }
+    (void)best;
+}
+
 extern "C" int gentle_canyon();
-extern "C" void subtle_maple();
-extern "C" void lucid_cove();
-extern "C" void serene_delta();
-extern "C" void gentle_spruce();
+extern "C" void bright_canyon();
+extern "C" void ivory_quartz();
+extern "C" void misty_crescent();
+extern "C" void sable_thorn();
 
 int main() {
     is_palindrome();
     sum_odds();
     greatest_divisor();
     swap_values();
-    subtle_maple();
-    lucid_cove();
-    serene_delta();
-    gentle_spruce();
+    text_length();
+    vector_max();
+    bright_canyon();
+    ivory_quartz();
+    misty_crescent();
+    sable_thorn();
     return gentle_canyon();
 }
